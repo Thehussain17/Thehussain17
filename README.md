@@ -36,9 +36,9 @@ LangChain · Gemini · SQL · Docker · Git
 
 ### Currently building
 
-→ AI agents
-→ Embodied AI
-→ Edge AI systems
-→ Computer vision
+→ AI agents <br>
+→ Embodied AI<br>
+→ Edge AI systems<br>
+→ Computer vision<br>
 
 [https://www.linkedin.com/in/mohammed-hussain-shaikh-/] [thehussain17@gmail.com]
