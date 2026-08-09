@@ -1,16 +1,44 @@
-## Hi there 👋
+# Mohammed Hussain Shaikh
 
-<!--
-**Thehussain17/Thehussain17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Engineer building intelligent systems that actually do things.
 
-Here are some ideas to get you started:
+I build AI agents, ML systems, and AI-powered applications with a focus on
+reasoning, automation, computer vision, and real-world deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring:
+- Agentic AI & tool-using LLMs
+- Multimodal AI
+- Reinforcement Learning
+- Edge AI
+- Computer Vision
+
+### Featured Projects
+
+🤖 Caleminder
+AI executive assistant that orchestrates Google Calendar, Tasks, Gmail,
+Contacts and Telegram using tool-calling agents.
+
+🧠 Transformer From Scratch
+A ground-up implementation of transformer architecture to understand
+attention, embeddings and language modeling.
+
+⚡ Energy Grid RL
+An OpenEnv environment for experimenting with reinforcement learning
+for energy-grid optimization.
+
+📏 FitCheck
+Computer vision system for estimating body measurements from images.
+
+### What I work with
+
+Python · PyTorch · OpenCV · MediaPipe · FastAPI · Flask · React ·
+LangChain · Gemini · SQL · Docker · Git
+
+### Currently building
+
+→ AI agents
+→ Embodied AI
+→ Edge AI systems
+→ Computer vision
+
+[Portfolio] [LinkedIn] [Email]
