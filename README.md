@@ -41,4 +41,4 @@ LangChain · Gemini · SQL · Docker · Git
 → Edge AI systems
 → Computer vision
 
-[Portfolio] [LinkedIn] [Email]
+[https://www.linkedin.com/in/mohammed-hussain-shaikh-/] [thehussain17@gmail.com]
